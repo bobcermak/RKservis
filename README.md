@@ -1,4 +1,4 @@
-# RKservis Jičín - vehicle inspections, tires, repairs, oil
+# RKservis Jičín - STK, pneu, opravy, olej
 
 ![RKservis-mockup](/images/original/RKservis-mockup.png)
 
