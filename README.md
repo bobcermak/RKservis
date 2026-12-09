@@ -1,14 +1,14 @@
-# RKservis Jičín - STK, pneu, opravy, olej
+# RKservis Jičín - vehicle inspections, tires, repairs, oil
 
 ![RKservis-mockup](/images/original/RKservis-mockup.png)
 
 ---
 
-[Náhled webu](https://bobcermak.github.io/RKservis/)
+[Website preview](https://bobcermak.github.io/RKservis/)
 
-## Licence
-Tento projekt je chráněn omezenou licencí. Kód smí být použit pouze pro referenční účely a nesmí být kopírován, modifikován nebo distribuován bez výslovného písemného souhlasu autora.
+## License
+This project is protected by a restricted license. The code may be used for reference purposes only and may not be copied, modified or distributed without the explicit written consent of the author.
 
-Podrobnosti naleznete v souboru [LICENSE](LICENSE.txt).
+See the [LICENSE](LICENSE.txt) file for details.
 
-Autor: Bob Čermák
+Author: Bob Čermák
